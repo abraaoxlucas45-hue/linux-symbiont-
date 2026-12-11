@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.env
+config.json
+fim_baseline.json
+state.json
+audit.jsonl

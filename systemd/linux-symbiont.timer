@@ -1,0 +1,11 @@
+[Unit]
+Description=Linux Symbiont 2-Minute Immune Pulse Timer
+
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=2min
+AccuracySec=10s
+Unit=linux-symbiont.service
+
+[Install]
+WantedBy=timers.target

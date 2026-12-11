@@ -1,0 +1,9 @@
+[Unit]
+Description=Linux Symbiont — Defensive HIDS & Self-Healing Watchdog
+After=network.target
+
+[Service]
+Type=oneshot
+Nice=10
+EnvironmentFile=-/etc/linux-symbiont/alerts.env
+ExecStart=/usr/bin/python3 /usr/local/bin/symbiont.py --check --quiet

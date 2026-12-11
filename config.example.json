@@ -1,0 +1,16 @@
+{
+  "critical_services": [
+    "sshd.service",
+    "firewalld.service",
+    "tailscaled.service"
+  ],
+  "fim_paths": [
+    "/etc/passwd",
+    "/etc/group",
+    "/etc/sudoers",
+    "/etc/ssh/sshd_config"
+  ],
+  "max_heals_per_hour": 3,
+  "alert_cooldown_sec": 1800,
+  "thermal_threshold_c": 80.0
+}
