@@ -58,6 +58,14 @@ sudo systemctl enable --now linux-symbiont.timer
 - All state, baseline, and append-only audit logs are stored with `0600` permissions.
 - Strictly defensive tool designed for personal and authorized host protection.
 
+## ☕ Support
+
+If you find this project useful, consider supporting my work on **Ko-fi**:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/abraaolucas)
+
+---
+
 ## 📄 License
 
 MIT License — see [LICENSE](LICENSE).
